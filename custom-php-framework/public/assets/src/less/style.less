@@ -1,0 +1,119 @@
+@import (less) "../vendor/reset.css";
+@import "https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap";
+
+@import "_variables";
+@import "_layout";
+@import "_nav";
+@import "_footer";
+@import "_index";
+@import "_show";
+@import "_edit";
+
+
+
+@bg-color: #f7f4fa;          // pastelowy fiolet
+@card-bg: #ffffff;
+@accent: #6a4c93;            // fioletowy akcent
+@mint: #b8e0d2;              // pastelowa mięta
+@peach: #ffe5d9;             // pastelowa brzoskwinia
+@border: #e8e3ef;
+@text: #2b2b2b;
+
+body {
+  font-family: system-ui, sans-serif;
+  background: @bg-color;
+  margin: 0;
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 90%;
+  max-width: 700px;
+  background: @card-bg;
+  padding: 24px 28px;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+  border: 1px solid @border;
+}
+
+h1 {
+  margin-top: 0;
+  color: @accent;
+  font-size: 26px;
+}
+
+nav {
+  margin-bottom: 20px;
+
+  a {
+    color: @accent;
+    text-decoration: none;
+    font-weight: 600;
+    margin-right: 12px;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+a {
+  color: @accent;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+form {
+  p {
+    margin-bottom: 14px;
+  }
+
+  input[type="text"],
+  input[type="number"] {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid lighten(@border, 5%);
+    background: lighten(@bg-color, 5%);
+    font-size: 14px;
+  }
+
+  button {
+    padding: 10px 18px;
+    background: @mint;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    color: @text;
+
+    &:hover {
+      background: darken(@mint, 5%);
+    }
+  }
+}
+
+.button-link {
+  display: inline-block;
+  padding: 8px 14px;
+  background: @peach;
+  border-radius: 8px;
+  text-decoration: none;
+  color: @text;
+  font-weight: 600;
+
+  &:hover {
+    background: darken(@peach, 5%);
+  }
+}
+
+
+body.albums {
+  background: @peach;
+  background-image: none;
+}
+
